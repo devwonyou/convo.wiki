@@ -6,6 +6,8 @@ Reduce audio files by only retaining parts with human sppeech
 - https://www.kdnuggets.com/2020/02/audio-data-analysis-deep-learning-python-part-1.html
 - https://realpython.com/python-speech-recognition/
 - https://stackoverflow.com/questions/62609778/detecting-whether-an-audio-file-has-speech-in-python
+- https://towardsdatascience.com/get-to-know-audio-feature-extraction-in-python-a499fdaefe42
+- https://ngbala6.medium.com/audio-processing-and-remove-silence-using-python-a7fe1552007a
 
 ## github topic search keys
 - silence removal
