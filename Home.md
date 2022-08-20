@@ -17,4 +17,11 @@ Reduce audio files by only retaining parts with human sppeech
 
 ## will look on to tools
 - https://speechbrain.github.io/tutorial_basics.html
+    - src: https://github.com/speechbrain/speechbrain
 - https://pypi.org/project/google-cloud-speech/
+
+## alternatives (manual editing)
+- audacity
+- https://www.ocenaudio.com/
+- https://www.reddit.com/r/podcasting/comments/ayersr/post_links_to_your_favorite_free_and_cheap_audio/
+
