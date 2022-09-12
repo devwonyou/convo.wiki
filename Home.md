@@ -1,6 +1,9 @@
 # convo
 Reduce audio files by only retaining parts with human sppeech
 
+## focus-resources
+- https://stackoverflow.com/questions/45526996/split-audio-files-using-silence-detection
+
 ## resources
 - https://www.geeksforgeeks.org/python-speech-recognition-on-large-audio-files/
 - https://www.kdnuggets.com/2020/02/audio-data-analysis-deep-learning-python-part-1.html
