@@ -1,6 +1,10 @@
 # convo
 Reduce audio files by only retaining parts with human sppeech
 
+## todo
+- [ ] function to get estimate background noise
+    - ref: https://stackoverflow.com/questions/49279425/extract-human-vocals-from-song
+
 ## focus-resources
 - https://stackoverflow.com/questions/45526996/split-audio-files-using-silence-detection
 
